@@ -18,7 +18,7 @@
 
 1. **账号归属权隔离**：正规免密 CDK 方案均在用户自有邮箱注册的官方账号上直接开通，账单记录可在官方 `Settings -> Billing` 中直接核验，不依赖任何第三方共享账户。
 2. **不交付明文密码**：操作过程无需提供邮箱密码或 OpenAI/Anthropic 登录密码。
-3. **会话（Session）清理规范**：若某类充值流程使用了临时一次性授权凭证，请在会员生效后第一时间于官网执行 **Log out of all devices** 并重新登录，使旧 Session 立即失效，确保会话长期安全。
+3. **会话（Session）清理规范**：若某类充值流程使用了临时一次性授权凭证，请在会员生效后第一时间于官网执行 `Log out of all devices` 并重新登录，使旧 Session 立即失效，确保会话长期安全。
 
 ---
 
@@ -28,7 +28,7 @@
 
 | 产品线 | 常见可选规格 | 接入方式特征 | 参考站点（技术对照） |
 | :--- | :--- | :--- | :--- |
-| **ChatGPT Go / Plus** | Go 基础档 / Plus 月度标准版 | 支持菲律宾区、埃及区、智利区等官方卡充或 iOS 渠道 CDK 自助兑换 | [ZeroAi](https://zeroai.si) |
+| **ChatGPT Go / Plus** | Go 基础档 / Plus 月度标准版 | 支持菲律宾区、埃及区、智利区等官方卡充或 iOS 渠道 CDK 自助兑换 | [ZeroAi.si](https://zeroai.si) |
 | **ChatGPT Pro** | Pro 100 / Pro 200 / Pro 500 档位 | 官方直充账单可查，满足高频推理与长上下文开发需求 | — |
 | **Codex 额度** | 250 ～ 5000 额度档 | 面向 CLI 与编码 Agent 用户的专项额度卡充 CDK | — |
 | **Claude Pro** | iOS 官方正规 CDK | 免密码、免 Cookie 升级，保障本地开发环境简洁 | — |
@@ -48,7 +48,7 @@ python3 price_calc.py
 
 ## 附：重度 AI Coding 环境隔离与移动端 Git Diff 协同方案（Claude Code 进阶）
 
-对于同时使用 **OpenAI Codex** 与 **Claude Code** 的双持开发者而言，通过官方 CDK 解决订阅成本后，下一步的核心工程瓶颈往往在于**长耗时编码任务的网络连接稳定性与多端协同效率**。
+对于同时使用 OpenAI Codex 与 Claude Code 的双持开发者而言，通过官方 CDK 解决订阅成本后，下一步的核心工程瓶颈往往在于**长耗时编码任务的网络连接稳定性与多端协同效率**。
 
 在实际研发流程中，可通过云端远程开发工作站架构（详见下表参考方案）补齐以下三项工程能力：
 
@@ -58,10 +58,11 @@ python3 price_calc.py
 
 | 工具链维度 | 负责环节 | 核心解决的工程问题 | 参考方案链接 |
 | :--- | :--- | :--- | :--- |
-| **订阅与额度层** | Codex / ChatGPT / Claude Pro 官方 CDK 兑换 | 多区成本对照与免密账单核销 | 见上表 ZeroAi |
-| **远程开发协同层** | Claude Code 云端主机与移动端协同 | 云端远程 Linux 开发环境托管、固定独立网络出口保障、移动端远程审阅与审批 `git diff` | [ReClaude](https://reclaude.si) |
+| 订阅与额度层 | Codex / ChatGPT / Claude Pro 官方 CDK 兑换 | 多区成本对照与免密账单核销 | 见上表 ZeroAi.si |
+| 远程开发协同层 | Claude Code 云端主机与移动端协同 | 云端远程 Linux 开发环境托管、固定独立网络出口保障、移动端远程审阅与审批 `git diff` | [ReClaude.si](https://reclaude.si) |
 
 ---
 
 ## 免责声明
+
 本仓库为独立开发者整理的开发环境配置与订阅成本测算技术笔记（采用 MIT License 开源），与 OpenAI、Anthropic、xAI 及任何文中提及的第三方平台均无隶属或商业合作关系。请开发者遵守各平台官方服务条款合规使用。
